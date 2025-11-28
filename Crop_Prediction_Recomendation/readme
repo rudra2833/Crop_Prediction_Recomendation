@@ -1,0 +1,106 @@
+// {
+//   "top_crop": "rice",
+//   "alternatives": [
+//     {"crop": "maize", "score": 0.72},
+//     {"crop": "papaya", "score": 0.65}
+//   ]
+// }
+
+
+
+// const data = {
+//   N, P, K, temperature, humidity, ph, rainfall
+// };
+
+// axios.post("http://localhost:5000/api/predict", data)
+//   .then(res => setResult(res.data))
+//   .catch(err => console.error(err));
+
+
+
+
+
+// Nitrogen (N):     90
+// Phosphorus (P):   42
+// Potassium (K):    43
+// Temperature (°C): 25
+// Humidity (%):     80
+// Soil pH:          6.5
+// Rainfall (mm):    200
+
+
+
+// {
+//   "State_Name": "Gujarat",
+//   "District_Name": "Rajkot",
+//   "Season": "Kharif",
+//   "Crop": "Groundnut",
+//   "Temperature": 30.2,
+//   "Humidity": 67.5,
+//   "Soil_Moisture": 22.8
+// }
+
+
+
+
+
+// {
+//     "predicted_yield": 14.522,
+//     "unit": "tonnes_per_hectare"
+// }
+
+
+
+
+
+
+
+
+
+
+
+checking input data from which is fetch at node server:
+
+Inputdata:  {
+  State_Name: 'Assam',
+  District_Name: 'BARPETA',
+  Season: 'Kharif',
+  Crop: 'Groundnut',
+  Temperature: 30.2,
+  Humidity: 67.5,
+  Soil_Moisture: 22.8
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python train_model.py --data '.\Main-1 Crop_Prediction_dataset.csv'
+
+
+
+
+
+
+
+
+// {
+//   "State_Name": "Assam",
+//   "District_Name": "BARPETA",
+//   "Season": "Kharif     ",
+//   "Crop": "Groundnut",
+//   "Temperature": 30.2,
+//   "Humidity": 67.5,
+//   "Soil_Moisture": 22.8
+// }

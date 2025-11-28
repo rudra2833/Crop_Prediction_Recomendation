@@ -1,0 +1,15 @@
+.App {
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+}
+
+nav {
+  background-color: #2d6a4f;
+  color: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+main > * {
+  margin-bottom: 1rem;
+}
