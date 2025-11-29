@@ -1165,6 +1165,7 @@ const YieldPrediction = () => {
                   placeholder={`Enter Temperature (${0}-${60})`}
                   min={0}
                   max={60}
+                  step="0.01"
                   required
                 />
               </div>
@@ -1181,6 +1182,7 @@ const YieldPrediction = () => {
                   placeholder={`Enter Humidity (${0}-${100})`}
                   min={0}
                   max={100}
+                  step="0.01"
                   required
                 />
               </div>
@@ -1193,7 +1195,9 @@ const YieldPrediction = () => {
                   className="form-control"
                   name="Soil_Moisture"
                   value={formData.Soil_Moisture}
+                  placeholder={`Enter Soil Moisture (%)`}
                   onChange={handleChange}
+                  step="0.01"
                   required
                 />
               </div>
